@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What Is Your Geo-match?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-gradient"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+    <div class="bg-sun"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <div class="cloud cloud-4"></div>
+    <div class="bg-mountains">
+      <div class="mountain mountain-far"></div>
+      <div class="mountain mountain-mid"></div>
+      <div class="mountain mountain-near"></div>
+    </div>
+    <div class="bg-hills">
+      <div class="hill hill-1"></div>
+      <div class="hill hill-2"></div>
+      <div class="hill hill-3"></div>
+    </div>
+    <div class="bg-shapes">
+      <span class="shape shape-circle"></span>
+      <span class="shape shape-triangle"></span>
+      <span class="shape shape-diamond"></span>
+      <span class="shape shape-hex"></span>
+      <span class="shape shape-ring"></span>
+      <span class="shape shape-wave"></span>
+    </div>
+  </div>
+
+  <main class="app">
+    <!-- Welcome -->
+    <section id="welcome" class="screen active">
+      <div class="card welcome-card">
+        <div class="badge">Personality Quiz</div>
+        <h1>What Is Your <span class="highlight">Geo-match</span>?</h1>
+        <p class="subtitle">
+          Answer 10 fun questions about your quirks, habits, and worldview.
+          Discover your Geo-match!
+        </p>
+        <button class="btn btn-primary" id="start-btn">Start the Quiz!</button>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz" class="screen">
+      <div class="card quiz-card">
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <p class="question-count" id="question-count">Question 1 of 10</p>
+        <h2 class="question-text" id="question-text"></h2>
+        <div class="choices" id="choices"></div>
+        <div class="nav-buttons">
+          <button class="btn btn-secondary" id="back-btn" disabled>← Back</button>
+          <button class="btn btn-primary" id="next-btn" disabled>Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results -->
+    <section id="results" class="screen">
+      <div class="card results-card">
+        <p class="result-label">Your Geo-match is...</p>
+        <div class="result-icon" id="result-icon" aria-hidden="true"></div>
+        <h2 class="result-title" id="result-title"></h2>
+        <p class="result-tagline" id="result-tagline"></p>
+        <div class="result-body">
+          <h3>What this says about you</h3>
+          <p id="result-description"></p>
+        </div>
+        <div class="result-traits" id="result-traits"></div>
+        <button class="btn btn-primary" id="retake-btn">Take the Quiz Again</button>
+        <p class="result-credit">Made by Ekas Singh</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="quiz.js"></script>
+</body>
+</html>
